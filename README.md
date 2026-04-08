@@ -146,6 +146,12 @@ A ALU agrega os módulos em arquivos `.dig` dentro de `dig/`, conectados por mul
 - NAND: `dig/nand8bits.dig` + `imagens/Nand.png`
 - XOR: `dig/xor8bits.dig` + `imagens/Xor.png`
 
+## Video de explicacao do projeto
+
+Link do video demonstrando e explicando o projeto:
+
+[Assista no YouTube](https://youtu.be/yjnVowzbidE)
+
 ## Como testar
 
 Para ver o processador funcionando em tempo real, abra o arquivo principal `dig/alu.dig` e inicie a simulação (botão **Play** na barra superior).
